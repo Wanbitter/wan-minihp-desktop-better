@@ -1,5 +1,7 @@
 # Desktop Better
 
+[访问产品主页与交互演示](https://wanbitter.github.io/wan-minihp-desktop-better/)
+
 Windows 桌面边缘启动器 · v0.0.42 · C# / WinForms
 
 把鼠标移到屏幕边缘，即可打开常用应用、文件和文件夹。支持直线与浅弧排列、分组网格、独立触发区和弹出位置。
@@ -35,3 +37,4 @@ Get-Content .\test\result.txt
 ~~~
 
 [下载校验值](download/SHA256SUMS.txt) · [使用教程](docs/guide.md)
+

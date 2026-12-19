@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Desktop Better · Windows 桌面启动器</title>
+<meta name="description" content="把常用应用和文件夹放在屏幕边缘。体验分组面板，下载 Windows 免安装版。"><link rel="icon" href="logo.ico">
+<style>
+*{box-sizing:border-box}body{margin:0;color:#102f33;background:#f9fbf8;font:16px/1.7 "Segoe UI","Microsoft YaHei",sans-serif}a{color:inherit;text-decoration:none}a:hover{color:#00857a}button{font:inherit;color:inherit;border:0;cursor:pointer}header,main,footer{width:min(1160px,90%);margin:auto}header,nav,.brand,footer,.actions,.panelhead{display:flex;align-items:center;justify-content:space-between;gap:24px}header{height:90px}.brand{font:bold 21px Arial;gap:10px;letter-spacing:-.6px}.brand img{width:37px}nav{font-size:14px;font-weight:600}
+.hero{display:grid;grid-template-columns:46% 54%;align-items:center;padding:48px 0 96px}.tag{font:600 13px Arial;color:#057568;letter-spacing:1px}.tag:before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:#12b69d;margin-right:10px}
+h1{font-size:clamp(42px,4.65vw,69px);line-height:1.2;letter-spacing:-.04em;margin:25px 0}em{font-style:normal;color:#007e73}p,small{color:#50686a}p{max-width:410px;margin:0 0 28px}.actions{justify-content:flex-start;gap:20px;flex-wrap:wrap;margin-bottom:12px}.cta{display:inline-flex;align-items:center;gap:12px;background:#006c64;color:white;padding:14px 23px;border-radius:14px;font-weight:600;box-shadow:0 8px 18px #006c6422}.cta:hover{background:#00574e;color:white}.cta svg{width:18px}.more{font-size:14px;font-weight:600}
+.stage{position:relative;isolation:isolate;border-radius:34px;overflow:hidden;background:linear-gradient(#99d4d8,#fff1ce 58%,#73caba);padding:44px 0 54px;display:grid;place-items:center;min-height:502px}.scene{position:absolute;inset:0;width:100%;height:100%;z-index:-1}.panel{width:min(356px,89%);padding:16px;border-radius:25px;background:#fffffff0;box-shadow:0 22px 48px #00393644,inset 0 1px white;animation:appear .24s ease-out}.panelhead{height:32px;padding:0 5px 12px;font-size:15px}.panelhead span{font-size:12px;color:#43706d}.grid{display:grid;grid-template-columns:1fr 1fr;gap:9px}.group{background:white;padding:12px;border-radius:15px;text-align:left;border:1px solid #dae8e7;font-size:13px;font-weight:600}.group:hover,.group:focus-visible{border-color:#42ad9e;background:#f2fffc}.group b{float:right;color:#007e73}.icons{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:11px;text-align:center}.icons i{display:grid;place-items:center;margin:auto;width:38px;height:38px;border-radius:11px;font:700 20px Arial;color:white;background:linear-gradient(145deg,#ffffff38,transparent),var(--c);box-shadow:0 3px 5px #1232}.icons span{font-size:12px}.group .icons{display:grid;font-size:12px}.solo{height:293px;align-content:center;animation:appear .18s ease-out}.solo i{width:64px;height:64px;font-size:32px;border-radius:18px;margin-bottom:7px}.back{background:#def5ef;border-radius:18px;font-size:13px;padding:3px 12px}.tip{position:absolute;bottom:16px;color:white;font-size:13px;letter-spacing:.05em}
+@keyframes appear{from{opacity:.4;transform:translateY(10px) scale(.97)}}
+section{padding:58px 0;border-top:1px solid #d9e4df}h2{font-size:34px;line-height:1.3;margin:0 0 34px}.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:6%}.num{font:600 14px monospace;color:#008074}h3{margin:10px 0;font-size:20px}#guide{background:#e7f3ee;padding:42px;border:0;border-radius:26px}#guide a{color:#006c64;font-weight:600}footer{padding:38px 0;font-size:13px}
+@media(max-width:850px){.hero{grid-template-columns:1fr;gap:36px;padding:32px 0 50px}.cols{display:block}.brand{font-size:17px;gap:6px}.brand img{width:30px}header{height:72px}nav{gap:12px;font-size:13px}nav a:first-child{display:none}.stage{min-height:440px;padding:26px 0 50px}.actions{gap:14px}.cta{padding:12px 16px}.panel{padding:12px}.group{padding:10px}h2{font-size:27px}#guide{padding:25px}section{padding:36px 0}footer{gap:10px;flex-wrap:wrap}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style></head><body>
+<header><a class="brand" href="#"><img src="logo.ico" alt="">Desktop Better</a><nav><a href="#features">功能</a><a href="#guide">安装指南</a><a href="https://github.com/Wanbitter/wan-minihp-desktop-better">GitHub ↗</a></nav></header>
+<main><div class="hero"><div><div class="tag">WINDOWS 10 / 11　 ·　 v0.0.42</div>
+<h1>常用应用，<br><em>靠边就能打开。</em></h1>
+<p>把应用、文件和文件夹按习惯分组。鼠标移到屏幕边缘，面板滑出；移开后自动收起，留给桌面更多空间。</p>
+<div class="actions"><a class="cta" href="https://github.com/Wanbitter/wan-minihp-desktop-better/releases/download/v0.0.42/DesktopBetter-0.0.42.zip"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M0 3L8 2V9H0ZM10 1.8L20 0V9H10ZM0 11H8V18L0 17ZM10 11H20V20L10 18.2Z"/></svg>下载 Windows 版</a><a class="more" href="#guide">如何安装 ↓</a></div>
+<small>免安装 ZIP · 约 241 KB · 需要 .NET Framework 4.8</small></div>
+<div class="stage"><svg class="scene" viewBox="0 0 600 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<circle cx="487" cy="113" r="56" fill="#fff6d6"/><path fill="#8dc9bf" d="M0 175Q140 108 310 242T600 165V500H0Z"/><path fill="#57b8af" d="M0 190Q160 355 310 266T600 196V500H0Z"/><path fill="#258d88" d="M0 246Q160 270 308 380T600 291V500H0Z"/><path fill="#126c6f" d="M0 410Q210 270 395 375T600 357V500H0Z"/><path fill="#06484e" d="M0 384Q176 505 369 432T600 389V500H0Z"/></svg>
+<div class="panel" id="demo" aria-live="polite"></div><div class="tip">交互演示 · 点击分组试试</div></div></div>
+<section id="features"><h2>按你的习惯，安排桌面</h2><div class="cols">
+<article><span class="num">01 / 位置</span><h3>从四条边自由唤出</h3><p>拖动预览里的触发条，再单独调整弹出位置。触发范围与面板位置可以分别居中。</p></article>
+<article><span class="num">02 / 分组</span><h3>一组展开，专注当下</h3><p>按工作、学习或娱乐收纳快捷方式。点斜箭头展开一组，按 Esc 回到原来的分页。</p></article>
+<article><span class="num">03 / 外观</span><h3>从一排图标到整页面板</h3><p>选直线或浅弧，搭配圆形或圆角方形图标。需要放更多应用时，自定义每组的行数和列数。</p></article>
+</div></section>
+<section id="guide"><h2>第一次使用</h2><div class="cols">
+<article><h3>1. 解压并运行</h3><p>下载 ZIP，全部解压到可写文件夹。双击 Launcher042.exe，应用会常驻任务栏通知区域。</p></article>
+<article><h3>2. 试试屏幕上沿</h3><p>鼠标碰到主屏顶部正中间，默认栏便会出现。点击 ＋ 搜索并添加常用入口。</p></article>
+<article><h3>3. 开启大面板</h3><p>双击托盘图标，在「布局」选择「大面板」，新建分组、添加应用并保存。</p></article></div>
+<p>程序未签名。运行前可在发布页核对 SHA-256 校验值。</p>
+<a href="https://github.com/Wanbitter/wan-minihp-desktop-better/blob/main/docs/guide.md">完整教程与常见问题 ↗</a>　<a href="https://github.com/Wanbitter/wan-minihp-desktop-better/releases/tag/v0.0.42">发布页 ↗</a></section></main>
+<footer><span>Desktop Better · Wanbitter</span><a href="https://github.com/Wanbitter/wan-minihp-desktop-better/issues">反馈问题 ↗</a></footer>
+<script>
+const groups=['开发工具','影音娱乐','办公学习','日常应用'];
+const apps=['终端','代码','数据库','笔记','音乐','播放器','录音','照片','文档','表格','演示','日历','邮件','浏览器','文件夹','设置'];
+const symbols=['›_','〈〉','▤','✎','♫','▶','≋','✿','W','X','P','17','✉','◎','▰','⚙'];
+const colors=['173348','197ce1','7055cb','efab2f','eb4772','733ae2','17b1a4','ec7a34','2856ba','038569','e35932','bf4375','0578cc','018e96','edac22','52708e'];
+const demo=document.querySelector('#demo');
+function icons(n,big){return symbols.slice(n*4,n*4+4).map((s,j)=>{let i=n*4+j;return '<span><i style="--c:#'+colors[i]+'">'+s+'</i>'+(big?apps[i]:'')+'</span>'}).join('')}
+function home(focus){demo.innerHTML='<div class="panelhead"><strong>应用面板</strong><span>4 个分组</span></div><div class="grid">'+groups.map((name,i)=>'<button class="group" aria-label="展开'+name+'"><b>↗</b>'+name+'<span class="icons">'+icons(i,false)+'</span></button>').join('')+'</div>';demo.querySelectorAll('button').forEach((b,i)=>{b.onclick=()=>openGroup(i);if(i===focus)b.focus({preventScroll:true})})}
+function openGroup(i){demo.innerHTML='<div class="panelhead"><strong>'+groups[i]+'</strong><button class="back">返回全部 ×</button></div><div class="icons solo">'+icons(i,true)+'</div>';let b=demo.querySelector('button');b.onclick=()=>home(i);b.focus({preventScroll:true})}
+document.addEventListener('keydown',e=>{if(e.key==='Escape')demo.querySelector('.back')?.click()});home();
+</script></body></html>
