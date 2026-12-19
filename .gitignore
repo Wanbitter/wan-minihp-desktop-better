@@ -1,0 +1,10 @@
+*.exe
+*.xml
+*.tmp
+*.lnk
+test/
+*.log
+*.bak
+.vs/
+bin/
+obj/
