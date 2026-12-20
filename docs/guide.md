@@ -2,15 +2,15 @@
 
 ## 下载与安装
 
-[下载 v0.0.42 ZIP](https://github.com/Wanbitter/wan-minihp-desktop-better/raw/refs/heads/main/download/DesktopBetter-0.0.42.zip)。仓库绿色 Code 按钮下载的是源码。若已经下载源码，打开 download 文件夹，找到其中的发布 ZIP。
+[下载 v0.0.44 ZIP](https://github.com/Wanbitter/wan-minihp-desktop-better/raw/refs/heads/main/download/DesktopBetter-0.0.44.zip)。仓库绿色 Code 按钮下载的是源码。若已经下载源码，打开 download 文件夹，找到其中的发布 ZIP。
 
 软件未进行代码签名。若 Windows 显示未知发布者，请先确认来源和校验值。无需关闭安全防护。可在下载目录运行下列 PowerShell 命令，与 [SHA256SUMS.txt](../download/SHA256SUMS.txt) 第一行比对。
 
 ~~~powershell
-Get-FileHash .\DesktopBetter-0.0.42.zip -Algorithm SHA256
+Get-FileHash .\DesktopBetter-0.0.44.zip -Algorithm SHA256
 ~~~
 
-右键 ZIP → 全部提取，选择文档目录下的 DesktopBetter 文件夹。双击 Launcher042.exe。请勿在压缩包中直接运行。若系统提示缺少 .NET Framework，请使用[微软官方下载页](https://dotnet.microsoft.com/download/dotnet-framework/net48)的 Runtime。
+右键 ZIP → 全部提取，选择文档目录下的 DesktopBetter 文件夹。双击 Launcher044.exe。请勿在压缩包中直接运行。若系统提示缺少 .NET Framework，请使用[微软官方下载页](https://dotnet.microsoft.com/download/dotnet-framework/net48)的 Runtime。
 
 ## 第一次唤出
 
@@ -33,3 +33,4 @@ Get-FileHash .\DesktopBetter-0.0.42.zip -Algorithm SHA256
 - **卸载**　关闭登录启动并保存，从托盘退出。备份需要的配置，再移除专用程序目录。固定入口指向的原文件无需删除。
 
 [返回首页](../README.md)
+
